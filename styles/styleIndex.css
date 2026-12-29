@@ -1,3 +1,109 @@
+/* RWD */
+/* === RWD: Index Page === */
+@media (max-width: 992px) {
+    .hero {
+        height: auto;
+        min-height: 60vh;
+        padding: 72px 24px;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .intro {
+        padding: 56px 24px;
+        gap: 32px;
+    }
+
+    .feature-grid,
+    .resource-grid {
+        padding: 0 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 52vh;
+        padding: 64px 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+
+    .hero p {
+        font-size: 1.15rem;
+    }
+
+    .intro {
+        flex-direction: column;
+        padding: 48px 20px;
+        gap: 24px;
+        text-align: center;
+    }
+
+    .features,
+    .resources {
+        padding: 56px 0;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 36px;
+    }
+
+    .section-subtitle {
+        padding: 0 20px;
+        margin-top: -16px;
+        margin-bottom: 32px;
+    }
+
+    .feature-grid,
+    .resource-grid {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .resource-card {
+        padding: 20px;
+    }
+
+    .resource-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 1.4rem;
+        margin-right: 16px;
+    }
+
+    .cta {
+        padding: 48px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.65rem;
+    }
+
+    .btn {
+        padding: 10px 22px;
+        font-size: 0.95rem;
+    }
+
+    .resource-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .resource-icon {
+        margin-right: 0;
+        margin-bottom: 12px;
+    }
+}
+
 /* =========================================
    Home Page Specific Styles
    ========================================= */
